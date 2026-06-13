@@ -422,6 +422,77 @@ export default function TeamPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
               <div className="relative">
                 <Image
+                  src="/images/bingcai-liu.jpeg"
+                  alt="Bingcai Liu"
+                  width={500}
+                  height={500}
+                  className="w-full aspect-square object-cover rounded-full"
+                />
+                <div className="absolute bottom-0 left-0 right-0 h-2 bg-red-600"></div>
+              </div>
+              <div className="space-y-6">
+                <div className="space-y-2">
+                  <div className="text-xs font-mono uppercase tracking-widest text-neutral-500">
+                    Senior Fellow, IPALAC Fellow on Data Innovation and International Partnerships
+                  </div>
+                  <h2 className="text-3xl md:text-4xl font-bold">Bingcai Liu, Ph.D.</h2>
+                  <div className="text-sm font-mono uppercase tracking-widest text-red-600">Beijing, China</div>
+                </div>
+
+                <p className="text-base md:text-lg">
+                  Bingcai Liu brings deep expertise in environmental economics, quantitative data analysis, and green
+                  finance to his role as Senior Fellow and IPALAC Fellow on Data Innovation and International
+                  Partnerships. He holds a Doctor of Philosophy in Environmental and Resource Economics from The Ohio
+                  State University and a Master's degree in Agriculture and Resource Economics from the University of
+                  California, Davis, grounding his work in rigorous empirical methodology and applied economic research.
+                </p>
+
+                <p className="text-base">
+                  His scholarship focuses on climate change, deforestation, and forest management — areas of increasing
+                  urgency for international policy collaboration. At The Ohio State University, Bingcai developed
+                  proficiency in spatial and statistical tools including R, SQL, Stata, and ArcGIS Pro, applying them to
+                  large-scale longitudinal analyses such as county-level forest carbon leakage dynamics under federal
+                  timber policy.
+                </p>
+
+                <div className="space-y-2">
+                  <h3 className="text-xl font-bold">Professional Experience</h3>
+                  <p className="text-base">
+                    Currently, Bingcai serves as both a Postdoctoral Research Fellow at the Central University of Finance
+                    and Economics and a Research Fellow at the International Institute of Green Finance (IIGF) in Beijing.
+                    In the latter role, he leads a UNDESA-commissioned project exploring how solar-plus technologies can
+                    advance the global Triple RE target by 2030, with a focus on South-South cooperation. Previously, at
+                    Denison University, he taught as both a Visiting Instructor of Economics and a Visiting Assistant
+                    Professor of Data Analytics, bridging quantitative methods with applied environmental policy for
+                    undergraduate audiences.
+                  </p>
+                </div>
+
+                <div className="space-y-2">
+                  <h3 className="text-xl font-bold">Publication</h3>
+                  <p className="text-base">
+                    <strong>Bingcai Liu</strong>. "Nitrogen Price and Concentration in the Mississippi River: Based on
+                    WRTDS Model." The Ohio State University.
+                    <a
+                      href="https://kb.osu.edu/items/06fdffc9-adc2-5b6f-a297-2071bb2ded80"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-600 hover:underline ml-1"
+                    >
+                      [Link]
+                    </a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="w-full py-12 md:py-16 border-b">
+          <div className="container px-4 md:px-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
+              <div className="relative">
+                <Image
                   src="/xiaoli-qin.jpg"
                   alt="Xiaoli Qin"
                   width={500}
