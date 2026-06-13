@@ -18,7 +18,7 @@ const spaceMono = Space_Mono({
 export const metadata = {
   title: "IPALAC - Institute for Pan Asia-Latin America Cooperation",
   description: "Fostering robust dialogues and facilitating international trade between Pan Asia and Latin America",
-    generator: 'v0.dev'
+    generator: 'v0.app'
 }
 
 export default function RootLayout({
